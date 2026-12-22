@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+<title>المطورة XO  لعبه + لعبة الكروت</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap');
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    min-height: 100vh;
+    font-family: 'Tajawal', sans-serif;
+    background: radial-gradient(circle at top left, #252538, #07080f 50%);
+    color: #f7f3ee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    text-align: center;
+  }
+  .page {
+    width: min(100%, 980px);
+    padding: 28px;
+    border-radius: 32px;
+    background: rgba(12, 16, 28, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4);
+  }
+  h1 {
+    font-size: clamp(2rem, 4vw, 3.6rem);
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #ffb347, #ff6b6b);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  p {
+    margin-bottom: 28px;
+    font-size: 1.1rem;
+    color: #d2d0dc;
+    line-height: 1.7;
+  }
+  .games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+  }
+  .game-card {
+    padding: 24px;
+    border-radius: 28px;
+    background: rgba(18, 24, 42, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .game-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 164, 64, 0.3);
+  }
+  .game-card h2 {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+    color: #fff;
+  }
+  .game-card p {
+    color: #bfc1d3;
+    font-size: 1rem;
+  }
+  .game-card a {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, #ff7b72, #ffb347);
+    transition: background 0.2s ease;
+  }
+  .game-card a:hover {
+    background: linear-gradient(135deg, #ff8d6a, #ffc373);
+  }
+  .footer {
+    margin-top: 26px;
+    font-size: 0.95rem;
+    color: #a9a6b9;
+  }
+  @media (max-width: 520px) {
+    .page {
+      padding: 20px;
+    }
+    .game-card {
+      padding: 18px;
+    }
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <h1>مرحبًا بك في ألعابك</h1>
+    <section class="games">
+      <article class="game-card">
+        <h2>🎮 المطورة XO لعبة</h2>
+        <p>تحدى صديقك في لعبة XO مع تصميم أنيق وتفاعل سهل.</p>
+        <a href="XO.html">اذهب للعبة XO</a>
+      </article>
+      <article class="game-card">
+        <h2>🎴 لعبة الكروت</h2>
+        <p>جرب لعبة الكروت مع تأثيرات وإثارة في كل نقرة.</p>
+        <a href="card game.html">اذهب للعبة الكروت</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
